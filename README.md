@@ -2,7 +2,7 @@
 
 A responsive personal productivity and goal-tracking web application built with React.js, Firebase (Authentication & Firestore), and Framer Motion, deployed on Vercel.
 
-Live Demo: [goal-tracking-dashboard--six.vercel.app](https://vercel.app)
+Live Demo: https://goal-tracking-dashboard--six.vercel.app/
 
 ## Features
 - **Secure User Authentication:** Email/password sign-up and login powered by Firebase Auth.
